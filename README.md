@@ -17,3 +17,5 @@
 [![Telegram](https://img.shields.io/badge/-Telegram-090909?style=for-the-badge&logo=telegram&logoColor=27A0D9)](http://www.t.me/espfns)
 [![Instagram](https://img.shields.io/badge/-Instagram-090909?style=for-the-badge&logo=instagram&logoColor=B4068E)](http://www.instagram.com/afonin077)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-090909?style=for-the-badge&logo=linkedin&logoColor=007BB6)](https://www.linkedin.com/in/daniil-afonin-9b325744a/)
+
+[![Anurag's github stats](https://github-readme-stats.vercel.app/api?username=baby1n&show_icons=true&theme=dark)](https://github.com/anuraghazra/github-readme-stats)
