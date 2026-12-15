@@ -1,30 +1,50 @@
-[![Header](https://github.com/baby1n/baby1n/blob/main/assets/header.png)](https://www.linkedin.com/in/daniil-afonin-9b325744a/)
-
 ## I'm a beginner Qa engineer
 
-### Language and Tools
-![Header](https://img.shields.io/badge/Jira-090909?style=for-the-badge&logo=jira&logoColor=136be1)
-![Header](https://img.shields.io/badge/Postman-090909?style=for-the-badge&logo=postman&logoColor=f76935)
-![Header](https://img.shields.io/badge/Swagger-090909?style=for-the-badge&logo=swagger&logoColor=7ede2b)
-![Header](https://img.shields.io/badge/Github-090909?style=for-the-badge&logo=github&logoColor=8cc4d7)
-![Header](https://img.shields.io/badge/DevTools-090909?style=for-the-badge&logo=googlechrome&logoColor=2674f2)
-![Header](https://img.shields.io/badge/Python-090909?style=for-the-badge&logo=python&logoColor=3776AB)
-![Qase](https://img.shields.io/badge/Qase-090909?style=for-the-badge&logo=qase&logoColor=4F46E5)
-![Confluence](https://img.shields.io/badge/Confluence-090909?style=for-the-badge&logo=confluence&logoColor=172B4D)
-![Linux](https://img.shields.io/badge/Linux-090909?style=for-the-badge&logo=linux&logoColor=FCC624)
-![Bash](https://img.shields.io/badge/Bash-090909?style=for-the-badge&logo=gnubash&logoColor=4EAA25)
-![Selenium IDE](https://img.shields.io/badge/Selenium_IDE-090909?style=for-the-badge&logo=selenium&logoColor=43B02A)
-![Katalon](https://img.shields.io/badge/Katalon-090909?style=for-the-badge&logo=katalon&logoColor=6C63FF)
-![BrowserStack](https://img.shields.io/badge/BrowserStack-090909?style=for-the-badge&logo=browserstack&logoColor=FF6C37)
-![JMeter](https://img.shields.io/badge/JMeter-090909?style=for-the-badge&logo=apachejmeter&logoColor=D22128)
-![SQL](https://img.shields.io/badge/SQL-090909?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-![Git](https://img.shields.io/badge/Git-090909?style=for-the-badge&logo=git&logoColor=F05032)
-![pytest](https://img.shields.io/badge/pytest-090909?style=for-the-badge&logo=pytest&logoColor=0A9EDC)
+## Language and Tools
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" height="45" alt="Jira"/>
+  <img src="https://cdn.simpleicons.org/qase/4F46E5" height="45" alt="Qase"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/trello/trello-original.svg" height="45" alt="Trello"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="45" alt="Git"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" height="45" alt="GitHub"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" height="45" alt="Postman"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg" height="45" alt="Swagger"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/selenium/selenium-original.svg" height="45" alt="Selenium IDE"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apache/apache-original.svg" height="45" alt="JMeter"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="45" alt="Python"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-original.svg" height="45" alt="pytest"/>
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/googlechrome.svg" height="45" alt="Chrome DevTools"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" height="45" alt="Linux"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" height="45" alt="Bash"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" height="45" alt="SQL"/>
+</p>
+
+<h3 align="center">Jira, Qase, Trello, Git, GitHub, Postman, Swagger, Selenium IDE, JMeter, Python, pytest, DevTools, Linux, Bash, SQL</h3>
 
 
+## Test Projects & Artifacts
+### links will be here
+### links will be here
+### links will be here
 
-[![Telegram](https://img.shields.io/badge/-Telegram-090909?style=for-the-badge&logo=telegram&logoColor=27A0D9)](http://www.t.me/espfns)
-[![Instagram](https://img.shields.io/badge/-Instagram-090909?style=for-the-badge&logo=instagram&logoColor=B4068E)](http://www.instagram.com/afonin077)
-![LinkedIn](https://img.shields.io/badge/LinkedIn-090909?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAABlUlEQVR42mNgGOKAEV2AK+3Q/8Hu6G+z7ODuZhpqjkd3J9NQczy6exmHouORAdNQz8SjHhj1wEj3AAs+yQQbCYapsaoY4vyZRxj+/Ps/GgOjHhj1wGBpjY42JYZDMUpIrY4MN0O6gxSDo6YAg5QAG8O3n/8Yrj37yrDq1GuGBUdekF0ss9AjlMq8ZBmqfeUZWJgQ/Sd2FiYGa1V+BmtVfoZQM1GG4MlXGb78/Dv4klB9gAJDvb8CiuPRgY0qP0N7qNLgzANF7jJEqYuzFmeQ4GcbnJn48K2PDLZt5xmEso8yGDWcZbjw6AtmWmZiZHDWEhx8Hrj/5gdDwKQrDOcefmH4+ecfw83n3xiCJl9l+I8lz2pLcQ0+D0zc9YThx+9/KGIvP/1ieP7xF4ZaQW7WweeBo7c/YRX/8O03hhg7C+Pg88Djdz+wiv/6Q53Kn+Ye+P7rH1bx/1RqvIy2Rkc9MOqBUQ+MemC0SzmahEY9MOqBUQ+MemDUA6MeGFAPIK89GErg2yw7RiZkzlBzPEYSGiqeQHYnALnognt1qd6lAAAAAElFTkSuQmCC)
+<div align="center">
 
-[![Anurag's github stats](https://github-readme-stats.vercel.app/api?username=baby1n&show_icons=true&theme=dark)](https://github.com/anuraghazra/github-readme-stats)
+### Let's Connect
+
+</div>
+
+<p align="center">
+<a href="https://www.instagram.com/afonin077/" target="_blank">
+  <img src="https://img.icons8.com/color/512/instagram-new.png" height="45" alt="Instagram"/>
+</a>
+<a href="https://t.me/espfns" target="_blank">
+    <img src="https://img.icons8.com/?size=512&id=63306&format=png" height="45" alt="Telegram"/>
+</a>
+  <a href="https://www.linkedin.com/in/afonin077/" target="_blank">
+    <img src="https://img.icons8.com/?size=512&id=13930&format=png" height="45" alt="LinkedIn"/>
+  </a>
+ <a href="mailto:beefzeef01@gmail.com">
+  <img src="https://img.icons8.com/color/512/gmail-new.png" height="45" alt="Gmail"/>
+</a>
+</p>
+
