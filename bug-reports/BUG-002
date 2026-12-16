@@ -1,0 +1,22 @@
+# BUG-002. problem_user: у всех товаров одно и то же фото
+
+Окружение: MacBook Air M5, macOS 26.5 (25F71), Google Chrome 158.0.8127.108  
+Версия сборки: N/A  
+Тестировщик: Afonin Daniil  
+Дата: 16.12.2026  
+URL: https://www.saucedemo.com (пароль пользователей: "secret_sauce")  
+Проверка: USR-01  
+Severity: Major  
+Priority: High
+
+Предусловия: открыта страница входа.
+
+Шаги:
+1. Войти под "problem_user".
+2. Посмотреть фото товаров в каталоге.
+
+Ожидаемый результат: у каждого товара своё фото, как у "standard_user".
+
+Фактический результат: у всех товаров одинаковое фото, не соответствующее товарам.
+
+Вложения: [screenshot_BUG-02.png](screenshots/screenshot_BUG-02.png)
