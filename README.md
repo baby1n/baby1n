@@ -1,4 +1,4 @@
-## I'm a beginner Qa engineer
+## I'm a begginer Qa engineer
 
 ## Language and Tools
 <p align="center">
@@ -24,11 +24,11 @@
 
 ## Test Projects & Artifacts
 ### SauceDemo (Manual QA)
-- [Тест-план](./test-plan.md)
-- [Чек-лист](./checklists/saucedemo.md)
-- [Тест-кейсы: Авторизация](./test-cases/auth.md)
-- [Баг-репорты](./bug-reports/)
-- [Скриншоты багов](./bug-reports/screenshots/)
+- [Test-plan](./test-plan.md)
+- [Checklist](./checklists/saucedemo.md)
+- [Test-cases: authorization](./test-cases/auth.md)
+- [Bug-reports](./bug-reports/)
+- [Screenshots of bugs](./bug-reports/screenshots/)
 
 <div align="center">
 
