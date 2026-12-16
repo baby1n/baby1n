@@ -23,9 +23,12 @@
 
 
 ## Test Projects & Artifacts
-### links will be here
-### links will be here
-### links will be here
+### SauceDemo (Manual QA)
+- [Тест-план](./test-plan.md)
+- [Чек-лист](./checklists/saucedemo.md)
+- [Тест-кейсы: Авторизация](./test-cases/auth.md)
+- [Баг-репорты](./bug-reports/)
+- [Скриншоты багов](./bug-reports/screenshots/)
 
 <div align="center">
 
