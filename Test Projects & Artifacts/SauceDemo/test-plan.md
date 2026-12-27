@@ -65,7 +65,7 @@
 
 ## 8. Результаты тестирования
 
-- тест-план;
-- [чек-лист](Test Projects & Artifacts/SauceDemo/checklist.md);
-- [тест-кейсы](Test Projects & Artifacts/SauceDemo/test-cases.md);
-- [баг-репорты](Test Projects & Artifacts/SauceDemo/bug-reports);
+- [Тест-план](test-plan.md);
+- [Чек-лист](checklist.md);
+- [Тест-кейсы](test-cases.md);
+- [Баг-репорты](bug-reports/).
