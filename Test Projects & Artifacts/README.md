@@ -6,10 +6,10 @@
 
 Тестирование веб-приложения SauceDemo.
 
-- [Open project](Test%20Projects%20%26%20Artifacts/SauceDemo/README.md)
+- [Open project](<Test Projects & Artifacts/SauceDemo/README.md>)
 
 ### 2. Mobile SMARTS — «Магазин 15, Базовый»
 
 Тестирование мобильного приложения Mobile SMARTS.
 
-- [Open project](Test%20Projects%20%26%20Artifacts/Mobile%20SMARTS%20-%20%D0%9C%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD%2015%2C%20%D0%91%D0%B0%D0%B7%D0%BE%D0%B2%D1%8B%D0%B9/README.md)
+- [Open project](<Test Projects & Artifacts/Mobile SMARTS - Магазин 15, Базовый/README.md>)
